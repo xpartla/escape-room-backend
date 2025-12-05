@@ -1,0 +1,6 @@
+@Game.API_HostAddress = http://192.168.1.148:5173
+
+GET {{Game.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
